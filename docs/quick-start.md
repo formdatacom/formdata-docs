@@ -11,47 +11,43 @@ Connect your first form, collect submissions, and get email notifications - in j
 ## Before you begin
 
 Here is what you will need:
-* A **Form-Data** account. You can sign up [here](https://app.form-data.com).
+* A **Form-Data** account. You can sign up [here](https://app2.form-data.com).
 * An **HTML form**. If you just want to test things up, you can use this [codepen form](https://codepen.io/danbars/pen/PodbWLr). 
 
 ## Create a form endpoint in Form-Data
 
-After you have signed up and logged in to [Form-Data](https://app.form-data.com), follow these steps:
+After you have signed up and logged in to [Form-Data](https://app2.form-data.com), follow these steps:
 
-### 1. Click 'New form' button
-After you've signed up and logged in to Form-Data webapp, click _New form_ button
+### 1. Create a form in your workspace
+Open **Forms** in your workspace and click **New form**.
 
-![New Form](/img/getting-started/new-form.png)
+![Forms toolbar with the New form button](/img/getting-started/new-form.png)
 
 ### 2. Name your form endpoint
 
-* Give your form endpoint a name ⓵
-* Click the checkmark ⓶ or press enter in order to save
+Enter a name and click **Create form**.
 
-![New Form](/img/getting-started/form-name.png)
+![New form dialog with Contact form entered as the name](/img/getting-started/form-name.png)
 
 ### 3. Turn on email notifications
 
-* Click the Email menu ⓵
-* Turn on the Email notifications toggle ⓶
-* Enter your email address ⓷. You can enter multiple addresses separated by comma or enter.
-* Click the checkmark ⓸ in order to save
+1. Open **Notifications** and turn on **Send notifications**.
+2. In **Send notifications to**, enter one or more email addresses separated by commas or new lines.
+3. Click **Save**.
 
-![New Form](/img/getting-started/email-notifications.png)
+![Email notification settings with a sample recipient](/img/email/email-notification.png)
 
 ### 4. Copy the form-handler URL
 
-* Click Test & Deploy ⓵
-* Click the Copy button ⓶. The URL will be copied to your clipboard
-* Continue to the next step to see how to use it
+Open **Connect your own form** and click the copy icon next to the endpoint URL.
 
-![New Form](/img/getting-started/copy-url.png)
+![Connect your own form shows the endpoint and copy button](/img/getting-started/copy-url.png)
 
 ## Build your HTML form
 
 * You can use plain HTML, or any frontend framework that you like, such as Vue, React, Svelte, etc. You can also use full-blown site builders such as Webflow.
 * If you just want to test things up, you can use this [codepen form](https://codepen.io/danbars/pen/PodbWLr).
-* Or, you can just use the test form that is available inside Form-Data under _Test & Deploy_ > _Test form handler_
+* Or, you can just use the test form that is available inside Form-Data under **Connect your own form**. Use **Playground** to try a request or **Code samples** to try an HTML form.
 
 Regardless of the stack that you choose, a form will essentially look like this:
 ```html

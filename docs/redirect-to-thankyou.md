@@ -18,9 +18,8 @@ To enable this option:
     ...
   </form>
   ```
-2. Then, in head over to Form-Data and click the _Settings_ menu ⓵.
-3. Scroll down to _Thank you page URL (Redirect)_
-4. Provide the full URL to which you want to redirect your users ⓶. Don't forget to save.
+2. Open **Settings** in the Form-Data editor.
+3. Under **Thank you page**, enter the full **Redirect URL** and click **Save**.
 
 :::caution Note
 Redirect only work if your form is using `method="post"`, as explained above. If you are using AJAX, this setting is simply ignored.
@@ -31,13 +30,12 @@ If your thank-you page has dynamic parts that use content from the form-submissi
 
 For example, you might want to write a message similar to this:
 
-> Thank you **Sarah** for your inquiry. We will get back to you to your email **sarahg37@gmail.com** within a few hours 
+> Thank you **Sarah** for your inquiry. We will get back to you to your email **sarah@example.com** within a few hours
 
 
 The name and the email of the user are taken from the form-submission. 
 
-To achieve this, turn on the toggle _Send data as query params_ ⓷. 
+To achieve this, turn on the toggle **Send data as query params**.
 This will make Form-Data append query params to your thank-you page URL, with the submitted data. You can then read those query params using Javascript and present a dynamic message to the user, as shown above.
 
-![Redirect to thank-you page](/img/redirect-to-thankyou.png)
-
+![Thank you page settings with an example redirect URL and Send data as query params turned on](/img/redirect-to-thankyou.png)

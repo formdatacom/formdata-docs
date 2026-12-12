@@ -21,12 +21,16 @@ For example, if your form looks like this:
 ```
 
 1. Note the `name` attribute of the input fields in your HTML.
-2. Go to Spam filter ⓵ and provide the names of the `email` ⓶, `message` ⓷ and `name` ⓸ fields as they appear in your html form. If you don't have such fields in your form, just leave this empty
-3. Don't forget to save once you update each field
+2. Open **Settings** → **Field names** and enter the matching field names. Leave any fields your form does not collect blank.
+3. Click **Save**.
 
-![Spam filter fields](/img/spam-filtering/automatic-filtering.png)
+![Field names settings used by the spam filter](/img/field-names.png)
 
 ## Add spam detection script
+For custom HTML forms, open **Spam filter** to find the optional spam detection script. Form Studio adds it automatically.
+
+![Automatic spam filtering settings and the optional script instructions](/img/spam-filtering/automatic-filtering.png)
+
 If you want to improve the spam detection rate even more, you can add a script to your page that will run additional checks on the client. 
 The main tests that it runs are checking whether the browser supports javascript, and how quickly submissions are made. More tests may be added in the future.
 
@@ -52,5 +56,3 @@ To add the script, follow these steps:
    :::tip
    If you are using a framework such as React or Vue, you will have to run this code _after_ the DOM element with your form was rendered. For example, in Vue, you can do this inside the `onMounted` hook
    :::
-
-## Feedback loop

@@ -12,13 +12,13 @@ Even though this option sounds counterintuitive, it does have 2 useful use cases
    Because in many cases these integrations are triggered from a server code, they might be considered as a bot by our spam filter. To avoid that, use the bypass option.
 
 To use this option:
-1. Navigate to the _Spam filter_ menu ⓵
-2. Scroll down to _Bypass spam check_ and turn the toggle on ⓶
-3. Choose some secret phrase ⓷. Make sure that it is not trivial. Click the green checkmark to save.
+1. Navigate to the **Spam filter** menu
+2. Scroll down to **Bypass spam check** and turn on **Enable**
+3. Enter a secret value and click **Save**.
 4. In your form submission, add a field named `_bypass` and set its value to the secret that you have chosen.
 
 :::caution Important
 This feature is not intended to be used in your public forms which are available to your users. Don't include a hidden field with the secret that your users will be able to see by using dev tools. 
 :::
 
-![Bypass spam check](/img/spam-filtering/bypass.png)
+![Bypass spam check settings with the secret field empty](/img/spam-filtering/bypass.png)

@@ -3,7 +3,7 @@ sidebar_position: 4
 description: Detect spam bots by using honeypot fields 
 ---
 
-# Hoenypot fields
+# Honeypot fields
 
 The honeypot technique is a simple and effective way to protect your web forms from spam and automated attacks.
 
@@ -24,8 +24,8 @@ To enable this option:
          tabindex="-1"
          autocomplete="off">
   ```
-2. In your form settings, click the _Spam filter_ ⓵ menu
+2. In your form settings, click the **Spam filter** menu
 3. Scroll down to _Honeypot field_ section, and set the name of the hidden field that you have created . Don't forget to save
 4. That's it. Bots that fill this field will be identified and marked as spam 
 
-![Filter by countries](/img/spam-filtering/honeypot.png)
+![Honeypot settings showing the field name and sample HTML](/img/spam-filtering/honeypot.png)

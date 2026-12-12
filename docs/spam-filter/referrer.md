@@ -15,7 +15,7 @@ We automatically allow `localhost` domain in order to allow developers to work l
 :::
 
 To enable this option:
-1. In your form settings, click the _Spam filter_ ⓵ menu
+1. In your form settings, click the **Spam filter** menu
 2. Scroll down to _Verify referrer_ section, and set the name of the domain that you'd like to allow. You can add multiple domains separated with comma. Don't forget to save.
 
-![Filter by countries](/img/spam-filtering/referrer.png)
+![Verify referrer settings with the Referrer domain field](/img/spam-filtering/referrer.png)

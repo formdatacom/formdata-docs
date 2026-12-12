@@ -15,11 +15,11 @@ Form-Data webhooks are powerful because you can transform the payload and even a
 :::
 
 To create a webhook:
-1. Click _Integrations_ menu ⓵
-2. Enter the URL where the webhook will be POSTed ⓶
-3. Enable the _Webhooks_ toggle ⓷
+1. Open **Integrations** in the form editor.
+2. Enter your endpoint in **Target URL**.
+3. Turn on **Enable** under **Webhooks** and click **Save**.
 
-![Create a webhook](/img/integrations/webhooks.png)
+![Webhooks enabled with an example Target URL](/img/integrations/webhooks.png)
 
 ## Validating webhook integrity
 Because the webhook is calling a URL that is open to the Internet, basically anyone can call that URL and impersonate to Form-Data.
@@ -141,8 +141,8 @@ We suggest using _Beeceptor_ which is free and does not require registration.
 You can follow these steps:
 1. Go to [Beeceptor.com](https://beeceptor.com/), and choose a subdomain. Let's say you chose `fooTest1020.free.beeceptor.com`
 2. After clicking _Create Endpoint_ you will get to a page that is waiting for a request to be made to that endpoint. Leave the tab open and head over to your form settings in Form-Data 
-3. Navigate to _Integrations_, enable the webhooks toggle, and paste the webhook URL that you picked into _Send webhooks to_ input box. Save.
-4. Now you have to submit your form. If you don't yet have a form, you can go to _Test & Deploy_, and click _Test form handler_ at the top. You'll get a demo form that you can use to test everything.
+3. Navigate to _Integrations_, enable the webhooks toggle, and paste the webhook URL that you picked into **Target URL**. Save.
+4. Now you have to submit your form. If you don't yet have a form, you can open **Connect your own form** and try a request in **Playground**.
 5. Head back to _Beeceptor_ tab that you have left open. You should see a line saying `POST /`. Click it, and you should see the request body. You can also click _View Headers_ to see the signature header.
 6. Don't forget to remove the webhook URL that you have created in step 3 once you finish your test. 
 

@@ -20,23 +20,17 @@ You can see the origin country of every submission in your form's inbox. You als
 :::
 
 To enable this option:
-1. Click the _Spam filter_ ⓵ menu
-2. Enable _Filter by countries_ toggle ⓶
-3. Select _Allow only the following countries_ ⓷
-4. In the dropdown, choose the countries that you'd like to allow ⓸. Don't forget to click the green checkmark in order to save
-5. That's it. Submissions from other countries will be blocked
+1. Open **Spam filter** and turn on **Enable** under **Filter by countries**.
+2. Select **Allow only the following countries**.
+3. Choose the countries you want to allow and click **Save**. Submissions from other countries will be blocked.
 
-![Filter by countries](/img/spam-filtering/country-filter.png)
+![Country filter enabled with Allow only the following countries selected and Canada on the allowlist](/img/spam-filtering/country-filter.png)
 
 ## Block submissions from specific countries
 
 If you receive spam submissions from certain countries which are outside of your target audience, you can block all submissions coming from these countries.
 
 To enable this option:
-1. Click the _Spam filter_ ⓵ menu
-2. Enable _Filter by countries_ toggle ⓶
-3. Select _Filter out the following countries_ ⓷
-4. In the dropdown, choose the countries that you'd like to filter out ⓸. Don't forget to click the green checkmark in order to save
-5. That's it. Submissions from the selected countries will be blocked
-
-![Filter by countries](/img/spam-filtering/country-filter-block.png)
+1. Open **Spam filter** and turn on **Enable** under **Filter by countries**.
+2. Select **Filter out the following countries**.
+3. Choose the countries you want to block and click **Save**.

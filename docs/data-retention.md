@@ -12,16 +12,13 @@ You can control for how long data is going to be stored on Form-Data's servers. 
 ### Data retention
 
 This setting controls for how many days submissions are stored on Form-Data's servers. During this time the submissions are available via Form-Data inbox.
-You can set this to any number of days between 0 and 730 days (2 years).
-By default, submissions are stored for 90 days. 
+New forms default to one month. The **Data retention** workspace add-on enables longer periods, up to 13 months.
 
 To change this setting:
-1. Navigate to the _Settings_ menu ⓵
-2. Scroll down to _Data retention_ and move the slider ⓶
+1. Open **Settings** in the form editor.
+2. Under **Submissions retention**, choose a period and click **Save**.
 
-:::caution Note
-Setting this number to 0 will still make Form-Data store the submission in its database, and only then delete it.
-:::
+![Submissions retention slider set to one month](/img/data-retention.png)
 
 :::caution Note
 Submissions marked as spam are deleted after a few days, regardless of this setting.
@@ -34,20 +31,18 @@ Changing this setting only affects submissions that are made _after_ the new set
 ### Files retention
 
 This setting controls for how many days Form-Data will keep files that were uploaded by your users.
-You can set this to any number of days between 7 and 730 (2 years).
-
-By default, files are stored for 90 days.
+File retention can be as short as one week and is capped by the form's submissions retention period.
 
 To change this setting:
-1. Navigate to the _Settings_ menu ⓵
-2. Scroll down to _Files retention_ and move the slider ⓷
+1. Open **File upload** in the form editor.
+2. Under **Files retention**, choose a period and click **Save**.
 
 :::info Note
-Files upload is only available with premium plan. By default, you get 1 GB of storage every month. Use this setting to avoid storing files for any longer than you need.
+This setting requires the **File Upload** workspace add-on.
 :::
 
 :::caution Note
 Changing this setting only affects submissions that are made _after_ the new setting was made.
 :::
 
-![Data retention](/img/data-retention.png)
+![Files retention slider in the File upload settings](/img/file-retention.png)

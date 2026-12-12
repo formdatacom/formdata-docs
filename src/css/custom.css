@@ -15,6 +15,8 @@
   --ifm-color-primary-lightest: #3cad6e;
   --ifm-code-font-size: 95%;
   --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+  --doc-image-border: #d0d7de;
+  --doc-image-shadow: 0 2px 6px rgba(31, 35, 40, 0.14);
 }
 
 /* For readability concerns, you should choose a lighter palette in dark mode. */
@@ -27,6 +29,14 @@
   --ifm-color-primary-lighter: #32d8b4;
   --ifm-color-primary-lightest: #4fddbf;
   --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+  --doc-image-border: #57606a;
+  --doc-image-shadow: 0 2px 6px rgba(0, 0, 0, 0.45);
+}
+
+.theme-doc-markdown img {
+  border: 1px solid var(--doc-image-border);
+  border-radius: 4px;
+  box-shadow: var(--doc-image-shadow);
 }
 
 html[data-embed='true'] .theme-doc-sidebar-container,

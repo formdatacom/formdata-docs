@@ -7,7 +7,7 @@ sidebar_position: 9
 If you want to allow your customers uploading files, you can easily do so with Form-Data.
 
 :::info Note
-This feature is only available with the Premium plan.
+This feature requires the **File Upload** workspace add-on.
 :::
 
 Form-Data provides a file upload widget.
@@ -15,7 +15,7 @@ When a user uploads files, they are uploaded directly to your files-bucket. You 
 
 ![Files upload widget](/img/files-upload-widget.png)
 
-To enable files-upload follow these steps:
+In the form editor, open **File upload**, turn on **Allow file upload on this form**, and click **Save**. For custom HTML forms, add the upload widget as described below.
 
 1. Add a standard `input` field to your HTML form:
    In your HTML form, in the place where you want the upload button to appear, add an input field and set it's _role_ attribute as follows
@@ -166,12 +166,12 @@ Chinese - TAIWAN -                   zh_TW
 ```
 
 ### Files retention
-You can control how much time uploaded files will be kept in your storage. This is useful for both regulation management and capacity optimization. This is controlled from your form's settings page in Form-Data web application.
+You can control how much time uploaded files will be kept in your storage. This is useful for both regulation management and capacity optimization. Set the period in the form editor under **File upload** → **Files retention**.
 Refer to [Files retention](data-retention.md#files-retention) for more information.
 ![Files retention](/img/file-retention.png)
 
 ### Emailing links to files
-The link to download files in the notification email contains a secure signed token to fetch the file. Therefore, anyone who gets this link will be able to download the file without log-in. It is possible to limit the time period for which the link will work. To do that, go to the form _settings > email > notification email_, and set the files link expiry. 
+The link to download files in the notification email contains a secure signed token to fetch the file. Therefore, anyone who gets this link will be able to download the file without log-in. It is possible to limit the time period for which the link will work. To do that, open **File upload** in the form editor, turn on **Set links expiry** under **Files link expiry**, and choose an interval.
 If you turn off the toggle, the link will be available as long as the file persists.
 
 ![Files link expiry](/img/files-link-expiry.png)

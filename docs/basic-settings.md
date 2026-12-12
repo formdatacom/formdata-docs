@@ -12,6 +12,10 @@ The _Form name_ lets you give a custom name to a form handler. This name is only
 
 ### Email field name
 
+For your own HTML form, open **Settings** → **Field names** in the form editor. Fill in **Email field**, **User’s name field**, and **Message field** where applicable, then click **Save**. Form Studio fills in these settings automatically.
+
+![Field names settings for an HTML form](/img/field-names.png)
+
 This setting is used by both the [spam filter](./spam-filter/auto-filtering) and the [auto-respond](./email/auto-response) feature, and therefore it is important to make sure that it's set correctly.
 
 You need to provide the `name` of the input field in your HTML form that is used to collect the users' email address.

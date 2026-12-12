@@ -15,50 +15,45 @@ In order to process your submissions through form-data follow these steps:
 
 ### 1. Login to Form-Data
 
-Go to [https://app.form-data.com](https://app.form-data.com) and login or signup
+Go to [https://app2.form-data.com](https://app2.form-data.com) and login or signup
 
-### 2. Click "New Form" button
+### 2. Create a form in your workspace
 
-![New form button](/img/webflow/02-new-form.png)
+Open **Forms** and click **New form**.
+
+![Forms toolbar with the New form button](/img/getting-started/new-form.png)
 
 ### 3. Name your form
 
-Give your form a meaningful name, and save by hitting Enter or the green check
+Enter a name and click **Create form**.
 
-![Name your form](/img/webflow/03-form-name.png)
+![New form dialog with Contact form entered as the name](/img/getting-started/form-name.png)
 
 ### 4. Set email notifications
 
-1. Click the _Email_ menu
-2. Enable the _Send notifications_ toggle
-3. Enter the email address to which you want the notifications to be sent. You can can enter multiple addresses by using comma or new-line
-4. Click the green checkmark to save.
+1. Open **Notifications** and turn on **Send notifications**.
+2. In **Send notifications to**, enter one or more addresses separated by commas or new lines.
+3. Click **Save**.
 
-![Email notification](/img/webflow/04-email-notification.png)
+![Email notifications enabled with a sample recipient](/img/email/email-notification.png)
 
-### 5. Time to deploy
+### 5. Copy your endpoint URL
 
-1. Click the _Deploy_ menu
-2. Copy the form's URL
+Open **Connect your own form** and click the copy icon next to the endpoint URL.
 
-![Deploy url](/img/webflow/05-deploy.png)
+![Connect your own form shows the endpoint and copy button](/img/getting-started/copy-url.png)
 
 ### 6. Configure Webflow
 
-In your Webflow editor -
+1. Select your form in Webflow and open its **Settings** panel.
+2. Under **Send to**, remove **Webflow** and **Email notifications** if they are listed. Add **Custom action**.
+3. Paste the Form-Data endpoint in the action field, select **POST**, and save.
+4. Publish your site, or export the updated code if you host it elsewhere.
 
-1. Select your form
-2. Click the Settings icon
-3. In the form's _Action_ field paste the form's URL that you've copied
-4. Make sure that the _Method_ is set to _POST_
-5. _Publish_
-
-
-
-![Configure webflow](/img/webflow/06-webflow.png)
+[See Webflow’s custom action instructions](https://help.webflow.com/hc/en-us/articles/33961347548563-How-do-I-add-forms-in-Webflow#send-submissions-using-a-custom-action).
 
 ### 7. Sit back and relax
 
 You're good to go! Submissions made to your Webflow site will now be sent to your email, and also appear in your Form-Data Inbox.
 
-Take the time to explore all other options in Form-Data."
+Take the time to explore all other options in Form-Data.

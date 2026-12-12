@@ -10,10 +10,14 @@ You can export all submissions to a CSV format for backup or in order to import 
 CSV files are limited to 10,000 records each. If you need more than that, split your export into multiple files by limiting it to shorter time frames.
 :::
 
-To export your submissions go to your form handler's admin page, and click the _Inbox_ menu.
+Open **Submissions** → **Inbox** in your workspace and select your form.
 
 You can filter the list using the from/to date filters available in the toolbar. The export will only include records that match the filters. 
 
-When you're ready, click the _Export_ button and confirm the dialog. 
+![Inbox toolbar with From and To date filters and the Export button](/img/export-csv.png)
 
-That's it! Your browser will download the exported CSV file.  
+When you're ready, click **Export** and confirm.
+
+![Export confirmation showing the limit of 10,000 records](/img/export-confirmation.png)
+
+That's it! Your browser will download the exported CSV file.

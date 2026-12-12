@@ -8,15 +8,15 @@ description: Send email notification every time a form is being submitted
 Use this feature to notify anyone by email, every time the form is being submitted. 
 
 To enable notifications:
-1. Navigate to _Email_ menu ⓵
-2. Turn on the _Send notifications_ toggle ⓶
-3. Add the email address to which you'd like to send notifications ⓷
+1. Open **Notifications** in the form editor.
+2. Turn on **Send notifications**.
+3. Add your recipients under **Send notifications to** and click **Save**.
 
 :::tip
 You can set multiple email addresses by using comma or new-line (enter)
 :::
 
-![email notifiations](/img/email/email-notification.png)
+![Email notifications enabled with a sample recipient](/img/email/email-notification.png)
 
 You can further customize the notification emails using the following settings:
 
@@ -44,8 +44,7 @@ Notification emails contain a button that takes you to the inbox in Form-Data we
 
 #### Files link expiry
 Notification emails have links to download users' uploaded files.
-By default, links are set to expire after 90 days.
-You change this to a different time, or completely turn off link expiry by turning the toggle off.
+You can set the expiry interval or turn expiry off under [**File upload** → **Files link expiry**](../files-upload.md#emailing-links-to-files).
 
 :::caution 
 File download links contain a security token and therefore can be used by anyone who gets them in order to download the files. 
