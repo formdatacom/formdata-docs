@@ -4,7 +4,11 @@ sidebar_position: 1
 
 # Terms of use
 
-By using Form-Data website located at https://form-data.com or any of its subdomains (the "Site") (collectively, the "Service"), you are agreeing to be bound by the following terms and conditions (“Terms of Service”). IF YOU ARE ENTERING INTO THIS AGREEMENT ON BEHALF OF A COMPANY OR OTHER LEGAL ENTITY, YOU REPRESENT THAT YOU HAVE THE AUTHORITY TO BIND SUCH ENTITY, ITS AFFILIATES AND ALL USERS WHO ACCESS OUR SERVICES THROUGH YOUR ACCOUNT TO THESE TERMS AND CONDITIONS, IN WHICH CASE THE TERMS “YOU” OR “YOUR” SHALL REFER TO SUCH ENTITY, ITS AFFILIATES AND USERS ASSOCIATED WITH IT. IF YOU DO NOT HAVE SUCH AUTHORITY, OR IF YOU DO NOT AGREE WITH THESE TERMS AND CONDITIONS, YOU MUST NOT ACCEPT THIS AGREEMENT AND MAY NOT USE THE SERVICES.
+Version 2026-12-17
+
+By using the Form-Data website at https://form-data.com and its subdomains (the "Site"), or the hosted Form-Data service through an integration such as WordPress (together, the "Service"), you agree to these Terms of Service. IF YOU ARE ENTERING INTO THIS AGREEMENT ON BEHALF OF A COMPANY OR OTHER LEGAL ENTITY, YOU REPRESENT THAT YOU HAVE THE AUTHORITY TO BIND SUCH ENTITY, ITS AFFILIATES AND ALL USERS WHO ACCESS OUR SERVICES THROUGH YOUR ACCOUNT TO THESE TERMS AND CONDITIONS, IN WHICH CASE THE TERMS “YOU” OR “YOUR” SHALL REFER TO SUCH ENTITY, ITS AFFILIATES AND USERS ASSOCIATED WITH IT. IF YOU DO NOT HAVE SUCH AUTHORITY, OR IF YOU DO NOT AGREE WITH THESE TERMS AND CONDITIONS, YOU MUST NOT ACCEPT THIS AGREEMENT AND MAY NOT USE THE SERVICES.
+
+When Form-Data processes personal data on your behalf, the [Data Processing Agreement](./data-processing-agreement.md) forms part of these Terms.
 
 Form-Data ("we", "us", or "our") reserves the right to update and change the Terms of Service from time to time at our discretion without notice. Any new features that augment or enhance the current Service, including the release of new tools and resources, shall be subject to the Terms of Service. Continued use of the Service after any such changes shall constitute your consent to such changes.
 
@@ -45,6 +49,14 @@ Abuse or excessively frequent requests to the Service via the API may result in 
 
 Form-Data reserves the right at any time to modify or discontinue, temporarily or permanently, your access to the API (or any part thereof) with or without notice.
 
+## WordPress Integration
+
+The distributed Form-Data plugin is licensed under the GNU General Public License, version 2 or any later version. The license governs your rights to use, modify, and redistribute the plugin. These Terms govern your use of the hosted Service and preserve the rights granted by the plugin license.
+
+By approving a connection, you confirm that you are authorized to connect the WordPress site to the selected Form-Data workspace. If you embed a hosted form or configure forwarding, you are responsible for the fields you collect and send, determining the applicable lawful basis, giving visitors required privacy information, and obtaining consent where required. The [Privacy Notice](./privacy-notice.md) describes how Form-Data processes submissions.
+
+If processing pauses because your workspace runs out of credits, Form-Data may hold an eligible submission for up to 30 days. If credits become available before it expires, Form-Data can resume processing it. Held submissions that expire are deleted. Disconnecting or uninstalling the plugin does not delete hosted forms or submissions. Manage hosted submissions in the Form-Data dashboard. Remove an embed from the WordPress page or unpublish the form to stop serving it there.
+
 ## Payment, Refunds, Upgrading and Downgrading Terms
 All paid plans must enter a valid credit card. Free accounts are not required to provide credit card details. An upgrade from the free plan to any paying plan will immediately bill you, unless a coupon code granting free usage for a period of time is used during the upgrade process.
 
@@ -57,7 +69,7 @@ Form-Data, in its sole discretion, has the right to suspend or terminate your ac
 
 You are solely responsible for properly canceling your account. You can cancel your account at any time by contacting hello@form-data.com and work through the process to cancel.
 
-All of your content will be inaccessible from the Service immediately upon cancellation. Within 30 days, all this content will be permanently deleted our service. This information can not be recovered once it has been permanently deleted.
+Your content becomes inaccessible through the dashboard when you cancel. You can export submissions before cancellation or contact us for a copy of the data we hold for or about you. We delete your content from active systems within 30 days of cancellation, subject to legal retention requirements. Backup copies expire automatically within 10 days of creation. The [Data Processing Agreement](./data-processing-agreement.md#return-deletion-and-verification) explains how we handle return and deletion of personal data we process on your behalf.
 
 If you cancel the Service before the end of your current paid up month, your cancellation will take effect immediately, and you will not be charged again. But there will not be any prorating of unused time in the last billing cycle.
 
@@ -80,7 +92,7 @@ We may, but have no obligation to, remove Content and Accounts containing Conten
 
 Verbal, physical, written or other abuse (including threats of abuse or retribution) of any Form-Data customer, employee, member, or officer will result in immediate account termination.
 
-You understand that the technical processing and transmission of the Service, including your Content, may be transferred unencrypted and involve (a) transmissions over various networks; and (b) changes to conform and adapt to technical requirements of connecting networks or devices.
+Our documented submission, file, and API endpoints use HTTPS. If you configure delivery to an email address, webhook, or other destination, you are responsible for choosing destinations and security settings appropriate for your data. The Service may adapt your Content to the technical requirements of the delivery methods you configure.
 
 You must not upload, post, host, or transmit unsolicited email, SMSs, or “spam” messages.
 
@@ -95,6 +107,8 @@ You expressly understand and agree that Form-Data shall not be liable for any di
 The failure of Form-Data to exercise or enforce any right or provision of the Terms of Service shall not constitute a waiver of such right or provision. The Terms of Service constitutes the entire agreement between you and Form-Data and govern your use of the Service, superceding any prior agreements between you and Form-Data (including, but not limited to, any prior versions of the Terms of Service).
 
 ## Disclaimers and Limitation of Liability
+The warranty exclusions and liability limits in these Terms apply only to the extent permitted by applicable law.
+
 To the fullest extent permissible by law, we disclaim all warranties of any kind, whether express or implied in respect of the Service and you use the Service at your own risk.
 
 You agree that neither we or our Associates shall be liable for any Losses which you may sustain however arising and whatever the cause, in particular pursuant to your or any 3rd Party’s use of, access to and/or interference with the Service.
@@ -103,6 +117,8 @@ You also agree that our liability to you pursuant to these Terms of Service shal
 
 ## Governing Law and Jurisdiction
 Except to the extent any applicable law provides otherwise, the Agreement and any access to or use of our Services will be governed by the laws of the state of Israel. The proper venue for any disputes arising out of or relating to the Agreement and any access to or use of our Services will be the court located in Tel-Aviv, Israel.
+
+Nothing in these Terms, including the refund, governing law, and venue provisions, limits rights or remedies you have under applicable mandatory consumer protection law.
 
 ## Questions?
 If you have any questions about these Terms of Service, please contact hello@form-data.com.

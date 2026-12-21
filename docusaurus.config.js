@@ -70,6 +70,14 @@ const config = {
           // routeBasePath: '/',
           editUrl: 'https://github.com/formdatacom/formdata-docs',
         },
+        blog: {
+          showReadingTime: true,
+          // Please change this to your repo.
+          // Remove this to remove the "edit this page" links.
+          editUrl:
+              'https://github.com/formdatacom/form-data-docs',
+          onUntruncatedBlogPosts: 'ignore',
+        },
         theme: {
           customCss: require.resolve('./src/css/custom.css'),
         },
@@ -99,7 +107,7 @@ const config = {
             position: 'left',
             label: 'Docs',
           },
-          // {to: '/blog', label: 'Blog', position: 'left'},
+          {to: '/blog', label: 'Blog', position: 'left'},
           {
             to: '/legal/terms-of-use',
             label: 'Legal',

@@ -75,7 +75,11 @@ If you have a question about this Privacy Policy, or you would like to contact u
 
 ## Visitors to Our Users’ Websites
 
-We also process information about visitors to our users’ websites, on behalf of our users and in accordance with our user agreements. Please note that our processing of that information on behalf of our users for their websites isn’t covered by this Privacy Policy. We encourage our users to post a privacy policy that accurately describes their practices on data collection, use, and sharing of personal information. If you’d like, you can also read more about the data we collect on behalf of our users in our Privacy Notice.
+The [Privacy Notice](./privacy-notice.md) describes how we process visitor information on behalf of users, including through WordPress embeds and Contact Form 7 forwarding. Site operators should explain their own data collection, use, and sharing in their privacy notices.
+
+## WordPress Account Connections
+
+When you request a connection, we receive the WordPress site URL and an installation identifier. When you approve it, we associate the installation with your Form-Data account and selected workspace, and record the accepted Terms version and approval time. We use this information to manage and secure the connection and keep a record of your approval.
                                                  
 ## Privacy Policy Changes
 

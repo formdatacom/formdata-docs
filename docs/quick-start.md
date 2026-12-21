@@ -6,6 +6,8 @@ sidebar_position: 2
 
 Connect your first form, collect submissions, and get email notifications - in just a few minutes
 
+Using WordPress? Follow the [WordPress guide](./integrations/wordpress.md) to embed a Studio form or connect Contact Form 7.
+
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/Y5VuoHQQASk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 
 ## Before you begin
@@ -62,6 +64,10 @@ There are 2 important thing to note here:
 * The form's `action` attribute. Paste your form's handler URL into the `action` attribute, replacing the string `YOUR_FORM_HANDLER_URL`. 
 * Each field has a `name` attribute. This is the name of the field that you'll get inside Form-Data when the form is submitted.
 
+
+## Set a deadline or submission limit (optional)
+
+By default, your form accepts submissions at any time. To run a registration or application period, [set the form’s availability](./basic-settings.md#form-availability) before sharing the link. If you want to exclude test entries, enable the submission limit after testing.
 
 ## Ta-Da!
 
