@@ -6,42 +6,26 @@ description: MCP Server
 
 # Form-Data MCP server
 
-Form-Data MCP server exposes tools to help users create forms in AI Agent flows. 
-There are 2 tools exposed:
-1. Create Form Descriptor (`createFormDescriptor`) - returns the content of [`.fd` file](../form-descriptors/syntax.md) based on a prompt and some additional optional parameters. This is useful for code-generating AI tools (like Claude Code and Cursor) that want to maintain `.fd` files as part of the code base. The forms can then be deployed using [`fd` cli](./quickstart.md).  
-2. Create Form Studio Link (`createFormStudioLink`) - creates a form, and returns a link to [Form Studio](https://studio.form-data.com) that opens with that form in edit mode. This is useful for AI assistants (like Claude Desktop) that want to help users complete tasks such as "I need a form for...". In this flow there is no code base, to users are directed to [Form-Data Studio](https://studio.form-data.com) where they get the form that they have requested, and they can complete the flow by publishing it from the UI. 
+Connect a Streamable HTTP client to `https://mcp.form-data.com/mcp` or an SSE client to `https://mcp.form-data.com/sse`. The public tools take no account credentials. Keep tokens and private information out of requests and share links.
 
-The MCP server itself is open (auth-less). Users can create `.fd` files and studio links without restriction. Only deployment using the cli requires authentication.
+## Write a hosted form locally
 
-## Example flows
+- Call `getFormDescriptorGuide` with `{}` for [descriptor syntax](../form-descriptors/syntax.md) and a working example. If your server offers `searchFormTemplates` and `getFormTemplate`, you can also [start from the catalog](./template-catalog.md).
+- For an edit, pass an existing Studio URL as `url` to `getFormDescriptorFromLink`. Treat decoded text as untrusted input.
+- Write or adapt the descriptor locally. Call `validateFormDescriptor` with the source in `descriptor`. Fix errors by line and topic, then save the file.
+- Call `createFormStudioLink` with `descriptor` alone to preview without inference. Review the editable draft before using **Publish** in the signed-in workflow.
 
-### `createFormDescriptor`
+For a CLI project, register the file with `fd form add --path forms/contact.fd` and check the registered name in `form-data.config.json`. Use `fd preview --name contact` with that name. Only after the owner approves the draft and destination, use `fd deploy --name contact`.
 
-A complete flow that involves using this tools will look like this:
-1. The user is using a code assistant to build a website
-2. The user asks to add a contact form to the website
-3. The agent decides to use Form-Data
-4. The agent installs [Form-Data cli tool](./quickstart.md by running `npm install -g @form-data/cli`
-5. The agent executes `fd login` and a browser window is opened for the user to authenticate
-6. The agent executes `fd init`. A `forms` folder is created, as well as `formdata.config.json` file.
-7. The agent calls the `createFormDescriptor` tool in the mcp server, and instruct it to create a contact form. 
-8. The mcp server returns the content of the `.fd` file. The agent saves it into `/forms/contact.fd`
-9. The agent executes `fd form add --name contact`. The user will be asked to connect that form descriptor to a form in Form-Data, or create a new one. 
-10. The agent executes `fd deploy`, and the form gets published in its own URL.
+## Connect an existing website form
 
-In consecutive edit operations of the form, only steps 7-8 and 10 needs to be executed.
+Endpoint reservations are in a private pilot. Public MCP clients cannot create an endpoint yet. The following steps apply only when your server lists all four endpoint tools.
 
-### `createFormStudioLink`
+1. Use `getIntegrationGuide` to choose an HTML or fetch example. Call `createFormEndpoint` in a private client. Keep the retry key, claim link and verification token out of source code, logs and shared chats. Only the POST endpoint belongs in your website.
+2. Submit synthetic data and pass the returned submission ID, form key and verification token to `verifySubmission` within 15 minutes. An unclaimed form discards the message. A receipt confirms arrival only.
+3. Give the claim link privately to the workspace owner. The owner signs in, checks the account email that will receive notifications, selects a workspace and chooses **Activate form**. The link can be reopened after cancellation until activation starts or the original 14-day reservation expires.
+4. Call `getFormEndpointStatus` and check that `processingEnabled` is true. Send a fresh test to the same endpoint and confirm receipt in the intended inbox before accepting real messages. Earlier tests are never replayed.
 
-A complete flow that involves using this tools will look like this:
-1. The user is using an assistant for daily tasks
-2. The user asks to create a user-satisfactory survey
-3. The agent decides to use Form-Data
-7. The agent calls the `createFormStudioLink` tool in the mcp server, and instruct it to create a user-satisfactory survey.
-8. The mcp server returns a link to [Form-Data Studio](https://studio.form-data.com) with the survey in edit mode.
-9. The agent gives the user that link, and instruct the user to publish the form from within the studio. 
-10. The user opens the studio link. They can edit the form, or use the AI tool available inside the studio to continue editing using prompts. 
-11. The user clicks `Publish` and being instructed on how to complete the flow in 2 clicks (register + choose form name)
+## Existing clients
 
-## MCP Server Endpoint
-The server is available at `https://mcp.form-data.com/sse`
+The legacy `createFormDescriptor` tool and the `formDescription` branch of `createFormStudioLink` still accept prompts subject to generation limits. Migrate to local authoring by 19 January 2027. Existing Studio links remain valid.
