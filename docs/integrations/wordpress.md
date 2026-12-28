@@ -9,7 +9,7 @@ Use the **Form-Data** plugin to embed a published Studio form on a WordPress pag
 
 ## Install the plugin
 
-If you received the Form-Data plugin ZIP, sign in to WordPress as an administrator. Open **Plugins → Add New Plugin → Upload Plugin**, choose the ZIP, then select **Install Now** and **Activate**.
+Sign in to WordPress as an administrator. Open **Plugins → Add New Plugin**, search for **Form-Data – Form Backend & Spam Protection**, then select **Install Now** and **Activate**. You can also find it in the [WordPress plugin directory](https://wordpress.org/plugins/form-data/).
 
 ## Embed a published Studio form
 
