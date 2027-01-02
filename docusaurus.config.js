@@ -131,8 +131,8 @@ const config = {
                 to: '/docs/quick-start',
               },
               {
-                label: 'Community portal',
-                href: 'https://community.form-data.com',
+                label: 'What’s new',
+                href: 'https://form-data.com/changelog',
               },
               {
                 label: 'GitHub',
